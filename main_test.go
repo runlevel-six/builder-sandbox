@@ -20,7 +20,7 @@ func TestShout(t *testing.T) {
 	}{
 		{"world", "world", "HELLO, WORLD"},
 		{"mixed case", "Go", "HELLO, GO"},
-		{"empty", "", "HELLO, "},
+		{"empty", "", "HELLO, WORLD"},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {

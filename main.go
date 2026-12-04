@@ -9,7 +9,12 @@ import (
 
 func greeting(name string) string { return "hello, " + name }
 
-func shout(name string) string { return strings.ToUpper(greeting(name)) }
+func shout(name string) string {
+	if name == "" {
+		name = "world"
+	}
+	return strings.ToUpper(greeting(name))
+}
 
 func farewell(name string) string { return "goodbye, " + name }
 
