@@ -5,4 +5,9 @@ import "fmt"
 
 func greeting(name string) string { return "hello, " + name }
 
-func main() { fmt.Println(greeting("world")) }
+func farewell(name string) string { return "goodbye, " + name }
+
+func main() {
+	fmt.Println(greeting("world"))
+	fmt.Println(farewell("world"))
+}

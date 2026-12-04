@@ -7,3 +7,9 @@ func TestGreeting(t *testing.T) {
 		t.Errorf("greeting: %q", got)
 	}
 }
+
+func TestFarewell(t *testing.T) {
+	if got := farewell("world"); got != "goodbye, world" {
+		t.Errorf("farewell: %q", got)
+	}
+}
