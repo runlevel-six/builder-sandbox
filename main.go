@@ -1,13 +1,26 @@
 // Command builder-sandbox greets. It exists to test familiar's builder.
 package main
 
-import "fmt"
+import (
+	"flag"
+	"fmt"
+	"strings"
+)
 
 func greeting(name string) string { return "hello, " + name }
+
+func shout(name string) string { return strings.ToUpper(greeting(name)) }
 
 func farewell(name string) string { return "goodbye, " + name }
 
 func main() {
-	fmt.Println(greeting("world"))
+	shoutFlag := flag.Bool("shout", false, "print the greeting in upper case")
+	flag.Parse()
+
+	if *shoutFlag {
+		fmt.Println(shout("world"))
+	} else {
+		fmt.Println(greeting("world"))
+	}
 	fmt.Println(farewell("world"))
 }
